@@ -1,11 +1,19 @@
 {
-  "version": "0.12.0",
-  "notes": "Çeviriden önce, isterseniz belgedeki resimler küçültülür ve kişisel veriler karartılır; ikisi ayrı ayrı seçilir. Taranmış grenli ve gölgeli sayfalarda yazı tanıma hızlandı ve düzeldi. Güncellemelerin indirildiği adres değişti.",
-  "pub_date": "2026-12-27T19:53:32Z",
+  "version": "0.12.1",
+  "notes": "Mac sürümü eklendi. \"PDF küçült\" bazı taranmış belgeleri küçültmüyordu, düzeltildi.",
+  "pub_date": "2026-12-27T20:42:18Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWlNidUhNR2tObDkrMVIzQ2ZYYlI0Z09vemZhUnZFcTVqQnhLdmxuZzJsZGwrdnRLSGFGcGxyWkNPbm45ZS92bEpCVWd0NktPYXlTYW9hdEdYM1FiZWFBNFR0RDZ4TEFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDAxMTc2CWZpbGU6TVRVeWFwQmVsZ2VDZXZpcmljaV8wLjEyLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTIuMApCSjNWZ05MQnNwRXdac0lCYUF4VkFCREx1MS9aMnh5b1JMZ1ZIOGtKWHM5NTBVcU9OUk5hUW5kYm9hMWdCWEEyczZVVFd2V1FmeW16aVVxRUlkSnBCdz09Cg==",
-      "url": "https://raw.githubusercontent.com/drmturhan/mtudf/main/kurulum/MTUyapBelgeCevirici_0.12.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWlNidUhNR2tObDZMWTkwL3ZVMU41WFJvdWtLVllZTzgrQ1E1OXZaSXUrNDhXL3htb0JuQWE3MU5ObnZpajlHRjNJc3Z2ejBCdm5Pb3I5WnhBUUV0cThjQzhSUXJPV3dJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDAzOTgyCWZpbGU6TVRVeWFwQmVsZ2VDZXZpcmljaV8wLjEyLjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTIuMQpzYWxrZ010b1hoQzFQT2dnMlZTaGYxMEdwVW9HcDVUVEJLVjluZzBTN1VqWGlIaXU4UnR1MFNkOFRKWm5XUkFpUk1Wa0lNSVYvbkZVWkM0Sk1VZ0dCQT09Cg==",
+      "url": "https://raw.githubusercontent.com/drmturhan/mtudf/main/kurulum/MTUyapBelgeCevirici_0.12.1_x64-setup.exe"
+    },
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWlNidUhNR2tObDJPM3MvTm1mMlZvYWxZSm5iKzVTZWNCOVMxOExPQS9VUEdXSXp4K25sMzJWOWo5TGs4elVvSitHWlpyWW9SWG1YNC9jeElsbldJOVl5L3N0aEZMU0FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDA0MTM3CWZpbGU6TVRVeWFwQmVsZ2VDZXZpcmljaV8wLjEyLjFfbWFjLmFwcC50YXIuZ3oKQVRXNVdHUjRnem5FSnNhRzdGUTV3Ky9naTFOQjI2VFNDRUFPbGt2M1o3WWF3SFlWTTBDY0NzUmNGRVV4a3k4b0FJWExkcnJqUHV6eSs2WC85RWZkQ0E9PQo=",
+      "url": "https://raw.githubusercontent.com/drmturhan/mtudf/main/kurulum/MTUyapBelgeCevirici_0.12.1_mac.app.tar.gz"
+    },
+    "darwin-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWlNidUhNR2tObDJPM3MvTm1mMlZvYWxZSm5iKzVTZWNCOVMxOExPQS9VUEdXSXp4K25sMzJWOWo5TGs4elVvSitHWlpyWW9SWG1YNC9jeElsbldJOVl5L3N0aEZMU0FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDA0MTM3CWZpbGU6TVRVeWFwQmVsZ2VDZXZpcmljaV8wLjEyLjFfbWFjLmFwcC50YXIuZ3oKQVRXNVdHUjRnem5FSnNhRzdGUTV3Ky9naTFOQjI2VFNDRUFPbGt2M1o3WWF3SFlWTTBDY0NzUmNGRVV4a3k4b0FJWExkcnJqUHV6eSs2WC85RWZkQ0E9PQo=",
+      "url": "https://raw.githubusercontent.com/drmturhan/mtudf/main/kurulum/MTUyapBelgeCevirici_0.12.1_mac.app.tar.gz"
     }
   }
 }

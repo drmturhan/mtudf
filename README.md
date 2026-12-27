@@ -1,12 +1,29 @@
 # MTUyapBelgeCevirici
 
-UYAP UDF ve Word (.docx) belgelerini birbirine ve PDF'e çeviren Windows programı. PDF'leri ve taranmış sayfaları düzenlenebilir belge yapar. Belgeleri birleştirir, karşılaştırır, Excel listesinden çoğaltır; süreleri takip eder. Çeviri ve yazı tanıma bilgisayarınızda yapılır.
+UYAP UDF ve Word (.docx) belgelerini birbirine ve PDF'e çeviren Windows ve Mac programı. PDF'leri ve taranmış sayfaları düzenlenebilir belge yapar. Belgeleri birleştirir, karşılaştırır, Excel listesinden çoğaltır; süreleri takip eder. Çeviri ve yazı tanıma bilgisayarınızda yapılır.
 
 ## Kurulum
 
-`kurulum` klasöründeki en yeni `setup.exe` dosyasını indirip çalıştırın. Program sonraki sürümleri açılışta kendisi haber verir, siz onaylayınca kurar.
+Dosyalar `kurulum` klasöründedir. Program sonraki sürümleri açılışta kendisi haber verir, siz onaylayınca kurar.
+
+### Windows
+
+[MTUyapBelgeCevirici_0.12.1_x64-setup.exe](https://github.com/drmturhan/mtudf/raw/main/kurulum/MTUyapBelgeCevirici_0.12.1_x64-setup.exe) dosyasını indirip çalıştırın.
 
 Kurulum dosyası Microsoft'un tanıdığı bir sertifikayla imzalı değildir. Bu yüzden Windows veya antivirüs programı uyarı gösterebilir.
+
+### Mac
+
+macOS 13.3 veya sonrası gerekir. Apple ve Intel işlemcili Mac'lerde çalışır.
+
+1. [MTUyapBelgeCevirici_0.12.1_mac.dmg](https://github.com/drmturhan/mtudf/raw/main/kurulum/MTUyapBelgeCevirici_0.12.1_mac.dmg) dosyasını indirip açın.
+2. Programı Uygulamalar (Applications) klasörüne sürükleyin.
+3. Programı açın. Apple'ın programı doğrulayamadığını söyleyen bir uyarı çıkar. "Bitti" düğmesine basın; "Çöp Sepeti'ne Taşı" programı siler.
+4. Sistem Ayarları > Gizlilik ve Güvenlik bölümünün altındaki "Yine de Aç" düğmesine basın.
+
+Bu adım yalnız ilk açılışta gerekir. Uyarının nedeni, programın Apple geliştirici hesabıyla imzalanmamış olmasıdır.
+
+`mac.app.tar.gz` dosyasını indirmeniz gerekmez; onu programın kendi güncellemesi kullanır.
 
 Bu depoda yalnız kurulum dosyaları bulunur. Adalet Bakanlığı'nın ya da UYAP'ın resmî programı değildir.
 
