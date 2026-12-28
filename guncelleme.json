@@ -1,19 +1,19 @@
 {
-  "version": "0.13.0",
-  "notes": "PDF okuyucu eklendi. \"Please wait...\" yazan Adobe formları (Anayasa Mahkemesi başvuru formu gibi) artık açılıyor ve her yerde açılan PDF'e çevrilebiliyor.",
-  "pub_date": "2026-12-28T09:06:55Z",
+  "version": "0.13.1",
+  "notes": "Önizlemede açılan her belge yazdırılır. Ekran görüntülü kullanım kılavuzu eklendi. Dilekçedeki hitap mahkeme adına karışmaz.",
+  "pub_date": "2026-12-28T10:13:23Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWlNidUhNR2tObDFuSnJvaWJpMEZock1RUDRVZTI2d3NzaEVCVDc0NzRoam5qTlA2TmpiNVk3VHVacXVQN3RkanBKWWh3dzBjVWMwYjVlUWNkakl4ZmYrS29WK1M3eUFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDQ4NDc0CWZpbGU6TVRVeWFwQmVsZ2VDZXZpcmljaV8wLjEzLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTMuMApTYVUyU2k0RjlLcmhPWGh5Q2kvN0JJZnVKd3A4WTR1TDg4djlVT054M2NzdE4yRURXenhGZjR6cm9GNEl2bnIxZ0dXLzNQN3hiRWRTZ1FtdjJUNFZBUT09Cg==",
-      "url": "https://raw.githubusercontent.com/drmturhan/mtudf/main/kurulum/MTUyapBelgeCevirici_0.13.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWlNidUhNR2tObDh6Q1NPS0ozNVhHMy9VcXFINFlYSnRXMldjMkJkQzQya1pGS3BxZTM3RU9NY0VuRjRZM1BSRzU4L01CWDlCUjA4SFNqRCtYR01lckl6VWFJZ1dXaWdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDUyNTA2CWZpbGU6TVRVeWFwQmVsZ2VDZXZpcmljaV8wLjEzLjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTMuMQptQ21KdDQwa3d1NjNSYVlDaWtoaUtGd3M3M3h0b1FZN3doYm82cWh6TTErSmJWVHl3Qlo3NDJaTnJNajg0RlBUL0ZXanE3cHRhUHVPd0pBMWZPVUdEQT09Cg==",
+      "url": "https://raw.githubusercontent.com/drmturhan/mtudf/main/kurulum/MTUyapBelgeCevirici_0.13.1_x64-setup.exe"
     },
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWlNidUhNR2tObDJtQkx0Wkc4RE82ekVleFI0VmE2eHNRMUVXcWV0Y0ZXZjV0WXVsOG9Ic0pQTlRiV2FYcjFjZWFwYjVTOXRuUy8yNmxESWs4ejViRC82eklSVm1teWc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDQ4ODA4CWZpbGU6TVRVeWFwQmVsZ2VDZXZpcmljaV8wLjEzLjBfbWFjLmFwcC50YXIuZ3oKS1FyRlN4VytTTXUxZUVkRUNYaEhlZGx3TGhyZFBjSVE5UXBwamRjbWJnTFdESEdlcjl2UTgzWVdJVjR6d04yeW1hU3M3RCtPOFIrbVA5ZEdlRXJRQWc9PQo=",
-      "url": "https://raw.githubusercontent.com/drmturhan/mtudf/main/kurulum/MTUyapBelgeCevirici_0.13.0_mac.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWlNidUhNR2tObDFlSjk2azVWd3dTTjdaUmpWSXZkL3k5d1ZsZERJOVZXeTRiMStPcDlwVFRGMHNJRzkzL0N3NjZtMU5VSWl0Znczc2lvaFZVU3h4cnF1UDl5NCs0a2dVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDUyODAzCWZpbGU6TVRVeWFwQmVsZ2VDZXZpcmljaV8wLjEzLjFfbWFjLmFwcC50YXIuZ3oKYkNPQldtWEE5Y3dtSEMzUlpKc1d2bjBWN0JSRGltb0JZakdZWURhVXNyVitHcWFDdUVWd2p6NmZGODY4cmkxakxRb1ZOQ0p4WmZwM3QwSUEvcEJpQWc9PQo=",
+      "url": "https://raw.githubusercontent.com/drmturhan/mtudf/main/kurulum/MTUyapBelgeCevirici_0.13.1_mac.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWlNidUhNR2tObDJtQkx0Wkc4RE82ekVleFI0VmE2eHNRMUVXcWV0Y0ZXZjV0WXVsOG9Ic0pQTlRiV2FYcjFjZWFwYjVTOXRuUy8yNmxESWs4ejViRC82eklSVm1teWc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDQ4ODA4CWZpbGU6TVRVeWFwQmVsZ2VDZXZpcmljaV8wLjEzLjBfbWFjLmFwcC50YXIuZ3oKS1FyRlN4VytTTXUxZUVkRUNYaEhlZGx3TGhyZFBjSVE5UXBwamRjbWJnTFdESEdlcjl2UTgzWVdJVjR6d04yeW1hU3M3RCtPOFIrbVA5ZEdlRXJRQWc9PQo=",
-      "url": "https://raw.githubusercontent.com/drmturhan/mtudf/main/kurulum/MTUyapBelgeCevirici_0.13.0_mac.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWlNidUhNR2tObDFlSjk2azVWd3dTTjdaUmpWSXZkL3k5d1ZsZERJOVZXeTRiMStPcDlwVFRGMHNJRzkzL0N3NjZtMU5VSWl0Znczc2lvaFZVU3h4cnF1UDl5NCs0a2dVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDUyODAzCWZpbGU6TVRVeWFwQmVsZ2VDZXZpcmljaV8wLjEzLjFfbWFjLmFwcC50YXIuZ3oKYkNPQldtWEE5Y3dtSEMzUlpKc1d2bjBWN0JSRGltb0JZakdZWURhVXNyVitHcWFDdUVWd2p6NmZGODY4cmkxakxRb1ZOQ0p4WmZwM3QwSUEvcEJpQWc9PQo=",
+      "url": "https://raw.githubusercontent.com/drmturhan/mtudf/main/kurulum/MTUyapBelgeCevirici_0.13.1_mac.app.tar.gz"
     }
   }
 }
