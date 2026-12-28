@@ -12,7 +12,9 @@ Dosyalar `kurulum` klasöründedir. Program sonraki sürümleri açılışta ken
 
 ### Windows
 
-[MTUyapBelgeCevirici_0.13.1_x64-setup.exe](https://github.com/drmturhan/mtudf/raw/main/kurulum/MTUyapBelgeCevirici_0.13.1_x64-setup.exe) dosyasını indirip çalıştırın.
+[MTUyapBelgeCevirici_0.13.2_x64-setup.exe](https://github.com/drmturhan/mtudf/raw/main/kurulum/MTUyapBelgeCevirici_0.13.2_x64-setup.exe) dosyasını indirip çalıştırın.
+
+64 bit Windows 10 veya 11 gerekir. Program Microsoft WebView2 bileşenini kullanır; Windows 10'da yoksa kurulum onu internetten indirir. İndiremezse [Microsoft'un kurulum dosyasını](https://go.microsoft.com/fwlink/p/?LinkId=2124703) çalıştırıp programı yeniden kurun.
 
 Kurulum dosyası Microsoft'un tanıdığı bir sertifikayla imzalı değildir. Bu yüzden Windows veya antivirüs programı uyarı gösterebilir.
 
@@ -20,7 +22,7 @@ Kurulum dosyası Microsoft'un tanıdığı bir sertifikayla imzalı değildir. B
 
 macOS 13.3 veya sonrası gerekir. Apple ve Intel işlemcili Mac'lerde çalışır.
 
-1. [MTUyapBelgeCevirici_0.13.1_mac.dmg](https://github.com/drmturhan/mtudf/raw/main/kurulum/MTUyapBelgeCevirici_0.13.1_mac.dmg) dosyasını indirip açın.
+1. [MTUyapBelgeCevirici_0.13.2_mac.dmg](https://github.com/drmturhan/mtudf/raw/main/kurulum/MTUyapBelgeCevirici_0.13.2_mac.dmg) dosyasını indirip açın.
 2. Programı Uygulamalar (Applications) klasörüne sürükleyin.
 3. Programı açın. Apple'ın programı doğrulayamadığını söyleyen bir uyarı çıkar. "Bitti" düğmesine basın; "Çöp Sepeti'ne Taşı" programı siler.
 4. Sistem Ayarları > Gizlilik ve Güvenlik bölümünün altındaki "Yine de Aç" düğmesine basın.
