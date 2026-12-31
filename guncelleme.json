@@ -1,19 +1,19 @@
 {
-  "version": "0.13.3",
-  "notes": "Word'den UDF'ye çeviride taranmış ek ve tam sayfa resim başlığıyla aynı sayfada kalır, boş sayfa oluşmaz. Altbilgideki sayfa numarası yazısı düzeltildi.",
-  "pub_date": "2026-12-31T09:01:10Z",
+  "version": "0.13.4",
+  "notes": "UDF'de buçuklu yazı boyutları artık doğru görünür, sayfa numarası altbilgi yazısının üstüne binmez, önizleme UYAP Editörü ile aynı sayfalanır.",
+  "pub_date": "2026-12-31T09:15:34Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWlNidUhNR2tObDdqVzBra2VhQlY2ZDQxelpBYnFTQWZqWWZCaFpFY3dHVG1SS1NQdUt3aThVejBpdVFDekk4djFCTVZtT0FldXpiMGtiSnNrblEwa1dRak8yNjVjcEFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzA3NTEzCWZpbGU6TVRVeWFwQmVsZ2VDZXZpcmljaV8wLjEzLjNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTMuMwpFb004Y0lKNEpNS3BvSWgwaHZBU0gra3VJTlhHMDI2alN4bkR2K1JPemEwQ2V2L2V0L2gzMzJqcHR3b3NlajlYZGFKNUdDK0RTMjMrdThOUDhUTTVEdz09Cg==",
-      "url": "https://raw.githubusercontent.com/drmturhan/mtudf/main/kurulum/MTUyapBelgeCevirici_0.13.3_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWlNidUhNR2tObDZFUjRNclZQTDNtYmU4cUZhZjRsc2VSQWlCUWxXdi9Fc2dvbFlBOGxmR0RRcElOaVB6NGF2dVplY0dGeEo3N0VnMkVrWU4xOHdhVE1EV2wwWHcrRmcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzA4MzM2CWZpbGU6TVRVeWFwQmVsZ2VDZXZpcmljaV8wLjEzLjRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTMuNApLbnRjdC9SUmpYUldSc1A4S2F2WHZURStmT2hZeFNlN2dKUll2UnhHSGtmZll4MkE3OTdvRzd1SlRZTW93amM5SVNMeHhyRE5LWnV4c295SXdOZm5CUT09Cg==",
+      "url": "https://raw.githubusercontent.com/drmturhan/mtudf/main/kurulum/MTUyapBelgeCevirici_0.13.4_x64-setup.exe"
     },
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWlNidUhNR2tObDVPMmRtREN2L3ZZMjhmUm1BWjkrdmUxK00vRmsvTXlVNndmOHRVV0ZCYnhkdGxXZTFudzV5Wmo1Uk16MGRFZEJwRnlPS1ZsSmhFYWsrSmJRVUFnZXdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzA3NjY4CWZpbGU6TVRVeWFwQmVsZ2VDZXZpcmljaV8wLjEzLjNfbWFjLmFwcC50YXIuZ3oKNU1CY1JxbUZNOUx5NlFZZFV2SE1WdVYrUzRoTVlJNW5ZYkFEUWFjSG9acXF4RHdLelkrNmR6S0dHcUhkOG0yM0RXcDRtQ05QMWZJaC9XVnlKcUx5RFE9PQo=",
-      "url": "https://raw.githubusercontent.com/drmturhan/mtudf/main/kurulum/MTUyapBelgeCevirici_0.13.3_mac.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWlNidUhNR2tObDErUFNFem5sclpXeDBJbmpQZFZJb1VoQUpZNXdIdmliSHFUOC90bmU5NEVVc3BQbGVUQjk3U2ZyQWdFVWxTZ3AxWG13SEhBTE1Xc05vREdnbWxJMFFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzA4NTMzCWZpbGU6TVRVeWFwQmVsZ2VDZXZpcmljaV8wLjEzLjRfbWFjLmFwcC50YXIuZ3oKZGZXM1A2ZHI2bjRLd2wwaG5hN2paYVZoU3JtZ0xWWWI4akZDVkRTTzk2QXRZeXhNVW5zdStubEUyZ29pUWFWdkU5YWtPa3UyWG50VW5saVpvWHhLQVE9PQo=",
+      "url": "https://raw.githubusercontent.com/drmturhan/mtudf/main/kurulum/MTUyapBelgeCevirici_0.13.4_mac.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWlNidUhNR2tObDVPMmRtREN2L3ZZMjhmUm1BWjkrdmUxK00vRmsvTXlVNndmOHRVV0ZCYnhkdGxXZTFudzV5Wmo1Uk16MGRFZEJwRnlPS1ZsSmhFYWsrSmJRVUFnZXdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzA3NjY4CWZpbGU6TVRVeWFwQmVsZ2VDZXZpcmljaV8wLjEzLjNfbWFjLmFwcC50YXIuZ3oKNU1CY1JxbUZNOUx5NlFZZFV2SE1WdVYrUzRoTVlJNW5ZYkFEUWFjSG9acXF4RHdLelkrNmR6S0dHcUhkOG0yM0RXcDRtQ05QMWZJaC9XVnlKcUx5RFE9PQo=",
-      "url": "https://raw.githubusercontent.com/drmturhan/mtudf/main/kurulum/MTUyapBelgeCevirici_0.13.3_mac.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWlNidUhNR2tObDErUFNFem5sclpXeDBJbmpQZFZJb1VoQUpZNXdIdmliSHFUOC90bmU5NEVVc3BQbGVUQjk3U2ZyQWdFVWxTZ3AxWG13SEhBTE1Xc05vREdnbWxJMFFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzA4NTMzCWZpbGU6TVRVeWFwQmVsZ2VDZXZpcmljaV8wLjEzLjRfbWFjLmFwcC50YXIuZ3oKZGZXM1A2ZHI2bjRLd2wwaG5hN2paYVZoU3JtZ0xWWWI4akZDVkRTTzk2QXRZeXhNVW5zdStubEUyZ29pUWFWdkU5YWtPa3UyWG50VW5saVpvWHhLQVE9PQo=",
+      "url": "https://raw.githubusercontent.com/drmturhan/mtudf/main/kurulum/MTUyapBelgeCevirici_0.13.4_mac.app.tar.gz"
     }
   }
 }
